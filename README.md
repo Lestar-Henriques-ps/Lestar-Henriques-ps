@@ -5,7 +5,7 @@
   <img src="assets/profile/hero.svg" width="100%" alt="Lestar Henriques — Engenharia de Dados, BI e automação.">
 </picture>
 <p align="center">
-  <a href="https://github.com/lestarhenriquesss-pixel">
+  <a href="https://github.com/Lestar-Henriques-ps">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=650&size=23&duration=2600&pause=900&color=5DE8E5&center=true&vCenter=true&width=920&lines=Engenharia+de+Dados+%26+Business+Intelligence;Dashboards+%7C+ETL+%2F+ELT+%7C+Automa%C3%A7%C3%A3o;Python+%7C+SQL+%7C+Power+BI+%7C+TypeScript;Decis%C3%B5es+mais+inteligentes+come%C3%A7am+com+dados" alt="Apresentação animada de Lestar Henriques">
   </a>
 </p>
@@ -114,7 +114,7 @@ O recorte inclui PRs de minha autoria fora da conta pessoal que estavam acessív
 
 O histórico e o calendário apresentam **91 dias, incluindo a data indicada nos cards**, para o mesmo recorte de PRs.
 
-[Consultar a atividade completa no GitHub](https://github.com/lestarhenriquesss-pixel?tab=overview).
+[Consultar a atividade completa no GitHub](https://github.com/Lestar-Henriques-ps?tab=overview).
 
 </details>
 
@@ -125,11 +125,11 @@ Experimentos pessoais com dados, automação e desenvolvimento — uma parte do 
 <details>
 <summary><b>Explorar repositórios e experimentos</b></summary>
 
-**[DASHIFY](https://github.com/lestarhenriquesss-pixel/DASHIFY)** — construção visual de dashboards e componentes analíticos.
+**[DASHIFY](https://github.com/Lestar-Henriques-ps/DASHIFY)** — construção visual de dashboards e componentes analíticos.
 
-**[Social Hub](https://github.com/lestarhenriquesss-pixel/social-hub-v3)** — automação de fluxos de conteúdo e integração com APIs.
+**[Social Hub](https://github.com/Lestar-Henriques-ps/social-hub-v3)** — automação de fluxos de conteúdo e integração com APIs.
 
-**[Arbitrage Bot](https://github.com/lestarhenriquesss-pixel/Arbitrage-Bot)** — laboratório de coleta, processamento e simulação de dados de mercado.
+**[Arbitrage Bot](https://github.com/Lestar-Henriques-ps/Arbitrage-Bot)** — laboratório de coleta, processamento e simulação de dados de mercado.
 
 **[Portfólio profissional](https://meu-portf-lio-steel.vercel.app/)** — apresentação de competências, análises e experimentos.
 
